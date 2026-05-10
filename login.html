@@ -1,0 +1,91 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вход / Регистрация - Фитнес-центр ЖИЗНЬ</title>
+    <link rel="stylesheet" href="style.css?v=20260420m1" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">ЖИЗНЬ</a>
+        <button class="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Главная</a></li>
+            <li><a href="about.html" class="nav__link">О нас</a></li>
+            <li><a href="services.html" class="nav__link">Услуги</a></li>
+            <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+            <li><a href="trainers.html" class="nav__link">Тренеры</a></li>
+            <li>
+              <a href="login.html" class="nav__link nav__link--accent">Войти</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="auth-container">
+        <div class="auth-tabs">
+          <div class="auth-tab active" data-form="login">Вход</div>
+          <div class="auth-tab" data-form="reg">Регистрация</div>
+        </div>
+
+        <form id="form-login" class="form active login-form">
+          <input type="email" name="email" placeholder="Email" required />
+          <input
+            type="password"
+            name="pass"
+            placeholder="Пароль"
+            minlength="6"
+            required
+          />
+          <button type="submit" class="btn btn-full">Войти</button>
+        </form>
+
+        <form id="form-reg" class="form reg-form">
+          <input type="text" name="name" placeholder="Ваше имя" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input
+            type="password"
+            name="pass"
+            placeholder="Пароль (мин. 6 символов)"
+            minlength="6"
+            required
+          />
+          <input
+            type="password"
+            name="passConfirm"
+            placeholder="Повторите пароль"
+            required
+          />
+          <button type="submit" class="btn btn-full">
+            Зарегистрироваться
+          </button>
+        </form>
+
+        <div class="msg"></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Фитнес-центр «ЖИЗНЬ». Все права защищены.</p>
+      </div>
+    </footer>
+    <script src="script.js?v=20260420m1"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+

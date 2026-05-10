@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Расписание - Фитнес-центр ЖИЗНЬ</title>
+    <link rel="stylesheet" href="style.css?v=20260420m1" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">ЖИЗНЬ</a>
+        <button class="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Главная</a></li>
+            <li><a href="about.html" class="nav__link">О нас</a></li>
+            <li><a href="services.html" class="nav__link">Услуги</a></li>
+            <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+            <li><a href="trainers.html" class="nav__link">Тренеры</a></li>
+            <li>
+              <a href="login.html" class="nav__link nav__link--accent">Войти</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1 class="page-title">
+        Расписание групповых занятий
+      </h1>
+      <div class="filters">
+        <button class="filter-btn active" data-type="all">Все</button>
+        <button class="filter-btn" data-type="yoga">Йога</button>
+        <button class="filter-btn" data-type="cycle">Сайкл</button>
+        <button class="filter-btn" data-type="stretch">Стретчинг</button>
+        <button class="filter-btn" data-type="strength">Силовые</button>
+        <button class="filter-btn" data-type="dance">Танцы</button>
+      </div>
+
+      <div class="card">
+        <div class="schedule-item" data-type="yoga">
+          <div class="schedule-time">08:00</div>
+          <div>
+            <div class="schedule-name">Утренняя йога</div>
+            <div class="schedule-trainer">Тренер: Анна К.</div>
+          </div>
+          <button class="btn btn-sm">
+            Записаться
+          </button>
+        </div>
+        <div class="schedule-item" data-type="cycle">
+          <div class="schedule-time">10:00</div>
+          <div>
+            <div class="schedule-name">Сайкл-тренинг</div>
+            <div class="schedule-trainer">Тренер: Дмитрий С.</div>
+          </div>
+          <button class="btn btn-sm">
+            Записаться
+          </button>
+        </div>
+        <div class="schedule-item" data-type="stretch">
+          <div class="schedule-time">17:30</div>
+          <div>
+            <div class="schedule-name">Стретчинг + МФР</div>
+            <div class="schedule-trainer">Тренер: Елена В.</div>
+          </div>
+          <button class="btn btn-sm">
+            Записаться
+          </button>
+        </div>
+        <div class="schedule-item" data-type="strength">
+          <div class="schedule-time">19:00</div>
+          <div>
+            <div class="schedule-name">Силовой функционал</div>
+            <div class="schedule-trainer">Тренер: Игорь М.</div>
+          </div>
+          <button class="btn btn-sm">
+            Записаться
+          </button>
+        </div>
+        <div class="schedule-item" data-type="dance">
+          <div class="schedule-time">20:30</div>
+          <div>
+            <div class="schedule-name">Латино-фитнес</div>
+            <div class="schedule-trainer">Тренер: Мария Л.</div>
+          </div>
+          <button class="btn btn-sm">
+            Записаться
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Фитнес-центр «ЖИЗНЬ». Все права защищены.</p>
+      </div>
+    </footer>
+    <script src="script.js?v=20260420m1"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+

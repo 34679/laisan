@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Услуги - Фитнес-центр ЖИЗНЬ</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="services.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">ЖИЗНЬ</a>
+        <button class="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Главная</a></li>
+            <li><a href="about.html" class="nav__link">О нас</a></li>
+            <li><a href="services.html" class="nav__link active">Услуги</a></li>
+            <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+            <li><a href="trainers.html" class="nav__link">Тренеры</a></li>
+            <li>
+              <a href="login.html" class="nav__link nav__link--accent">Войти</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Услуги и направления</h1>
+        <p>Выберите формат тренировок, который подходит именно вам</p>
+      </section>
+
+      <div class="cards" id="servicesCardsContainer">
+        <!-- Карточки будут загружены из JS -->
+      </div>
+
+      <div class="services-actions">
+        <a href="schedule.html" class="btn">Посмотреть расписание</a>
+        <a href="login.html" class="btn btn-secondary">Записаться на пробное</a>
+      </div>
+    </main>
+
+    <!-- Модальное окно -->
+    <div id="serviceModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modalTitle">Название услуги</h2>
+          <button class="modal-close" aria-label="Закрыть">&times;</button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImage" class="modal-detail-img" src="" alt="" />
+          <div id="modalPrice" class="modal-detail-price"></div>
+          <div id="modalDescription" class="modal-detail-description"></div>
+          <div id="modalFeatures" class="modal-features">
+            <h4>Что входит в услугу:</h4>
+            <ul id="modalFeaturesList"></ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="modalBookBtn" class="btn">Записаться на услугу</button>
+          <button id="modalCloseBtn" class="btn btn-secondary">Закрыть</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Фитнес-центр «ЖИЗНЬ». Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="services.js"></script>
+  </body>
+</html>
+
+
+
+
+

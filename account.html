@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Личный кабинет - Фитнес-центр ЖИЗНЬ</title>
+    <link rel="stylesheet" href="style.css?v=20260420m1" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">ЖИЗНЬ</a>
+        <button class="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Главная</a></li>
+            <li><a href="about.html" class="nav__link">О нас</a></li>
+            <li><a href="services.html" class="nav__link">Услуги</a></li>
+            <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+            <li><a href="trainers.html" class="nav__link">Тренеры</a></li>
+            <li>
+              <a href="login.html" class="nav__link nav__link--accent">Войти</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" data-account-page>
+      <section class="hero">
+        <h1>Личный кабинет</h1>
+        <p>Профиль пользователя и история заявок на тренировки</p>
+      </section>
+
+      <section id="account-guest-block" class="auth-container hidden">
+        <h2 class="admin-title">Войдите в аккаунт</h2>
+        <p class="admin-subtitle">
+          Доступ к личному кабинету открыт только после проверки email и пароля.
+        </p>
+        <a href="login.html" class="btn btn-full">Перейти ко входу</a>
+      </section>
+
+      <section id="account-content-block" class="hidden">
+        <section class="card account-profile-card">
+          <div>
+            <h2 id="account-name">-</h2>
+            <p id="account-email" class="account-email">-</p>
+          </div>
+          <button id="account-logout-btn" type="button" class="btn btn-secondary">Выйти</button>
+        </section>
+
+        <div class="account-grid">
+          <div class="admin-stat-card">
+            <div class="admin-stat-title">Роль</div>
+            <div id="account-role" class="account-stat-value">-</div>
+          </div>
+          <div class="admin-stat-card">
+            <div class="admin-stat-title">Дата регистрации</div>
+            <div id="account-created" class="account-stat-value">-</div>
+          </div>
+        </div>
+
+        <section class="card admin-card">
+          <h2>Мои заявки</h2>
+          <p id="account-empty-bookings" class="admin-muted hidden">У вас пока нет заявок.</p>
+          <div class="admin-table-wrap">
+            <table class="admin-table account-table">
+              <thead>
+                <tr>
+                  <th>Тренировка</th>
+                  <th>Дата</th>
+                  <th>Статус</th>
+                </tr>
+              </thead>
+              <tbody id="account-bookings-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Фитнес-центр «ЖИЗНЬ». Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="script.js?v=20260420m1"></script>
+  </body>
+</html>
